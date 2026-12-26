@@ -4,54 +4,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Password Generator</title>
+
+    <title>Quiz Application</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="container">
+    <div class="quiz-container">
 
-        <h1>Password Generator</h1>
-        <p>Create a strong and secure password</p>
+        <h1>Online Quiz Application</h1>
 
-        <div class="password-box">
-            <input type="text" id="password" placeholder="Your password" readonly>
-            <button id="copyBtn">Copy</button>
+        <div id="quiz-box">
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="answer-buttons">
+
+                <!-- Options will appear here -->
+
+            </div>
+
+            <button id="next-btn">Next Question</button>
+
         </div>
 
-        <div class="length-box">
-            <label>Password Length:</label>
-            <input type="number" id="length" value="12" min="4" max="30">
+        <div id="result-box" class="hide">
+
+            <h2>Quiz Completed!</h2>
+
+            <h3 id="score">Your Score: 0/10</h3>
+
+            <button onclick="restartQuiz()">Restart Quiz</button>
+
         </div>
-
-        <div class="options">
-            <label>
-                <input type="checkbox" id="uppercase" checked>
-                Uppercase (A-Z)
-            </label>
-
-            <label>
-                <input type="checkbox" id="lowercase" checked>
-                Lowercase (a-z)
-            </label>
-
-            <label>
-                <input type="checkbox" id="numbers" checked>
-                Numbers (0-9)
-            </label>
-
-            <label>
-                <input type="checkbox" id="symbols">
-                Symbols (!@#$)
-            </label>
-        </div>
-
-        <button id="generateBtn">Generate Password</button>
-
-        <p id="message"></p>
 
     </div>
+    
 
-    <script src="script.js"></script>
+    <script src="style.js"></script>
+
 </body>
 </html>
