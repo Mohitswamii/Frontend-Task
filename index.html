@@ -4,46 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Quiz Application</title>
+    <title>Student Grade Calculator</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="quiz-container">
+    <div class="container">
 
-        <h1>Online Quiz Application</h1>
+        <h1>Student Grade Calculator</h1>
+        <p>Enter your marks below</p>
 
-        <div id="quiz-box">
+        <input type="text" id="name" placeholder="Enter Student Name">
 
-            <h2 id="question">Question will appear here</h2>
+        <input type="number" id="sub1" placeholder="Subject 1 Marks">
+        <input type="number" id="sub2" placeholder="Subject 2 Marks">
+        <input type="number" id="sub3" placeholder="Subject 3 Marks">
+        <input type="number" id="sub4" placeholder="Subject 4 Marks">
+        <input type="number" id="sub5" placeholder="Subject 5 Marks">
 
-            <div id="answer-buttons">
+        <button onclick="calculateGrade()">Calculate Result</button>
 
-                <!-- Options will appear here -->
-
-            </div>
-
-            <button id="next-btn">Next Question</button>
-
-        </div>
-
-        <div id="result-box" class="hide">
-
-            <h2>Quiz Completed!</h2>
-
-            <h3 id="score">Your Score: 0/10</h3>
-
-            <button onclick="restartQuiz()">Restart Quiz</button>
-
-        </div>
+        <div id="result"></div>
 
     </div>
-    
 
-    <script src="style.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
